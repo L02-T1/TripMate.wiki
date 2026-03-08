@@ -1,10 +1,12 @@
 **1. Feature List (Danh sách tính năng)**
 Nhóm 1 – Quản lý nhóm
-_Feature          | Mô tả_
+Feature           | Mô tả
+--                | --
 Create Trip Group | Tạo nhóm du lịch
 Invite Members    | Mời thành viên qua link / QR
 Member Management | Xem danh sách thành viên
-Nhóm 2 - quản lý chi tiêu
+
+</body></html>Nhóm 2 - quản lý chi tiêu
 _Feature             | Mô tả_
 Add Expense          | Thêm khoản chi
 Split Expense        | Chia tiền cho các thành viên
