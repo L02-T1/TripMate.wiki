@@ -29,24 +29,25 @@ Nhóm 4 – Thanh toán
 
 Nhóm 5 – Tiện ích
 | Feature          | Mô tả                          |
+| --------------------- | --------------------------|
 | Currency Support | Hỗ trợ nhiều loại tiền         |
 | Offline Mode     | Ghi chi tiêu khi không có mạng |
 | Notifications    | Thông báo khi có chi tiêu mới  |
 **2. Impact – Effort Matrix**
 - Phân loại tính năng theo tác động (Impact) và độ khó phát triển (Effort).
-Feature | Impact | Effort | Priority
--- | -- | -- | --
-Create Trip Group | High | Low | MVP
-Invite Members | High | Low | MVP
-Add Expense | Very High | Low | MVP
-Split Expense | Very High | Medium | MVP
-Expense List | High | Low | MVP
-Individual Balance | Very High | Medium | MVP
-Settlement Suggestion | High | High | Later
-Attach Photo Receipt | Medium | Medium | Later
-Currency Support | Medium | Medium | Later
-Offline Mode | Medium | High | Later
-Notifications | Low | Medium | Later
+Feature                  | Impact    | Effort | Priority
+--                       | --        | --     | --
+Create Trip Group        | High      | Low    | MVP
+Invite Members           | High      | Low    | MVP
+Add Expense              | Very High | Low    | MVP
+Split Expense            | Very High | Medium | MVP
+Expense List             | High      | Low    | MVP
+Individual Balance       | Very High | Medium | MVP
+Settlement Suggestion    | High      | High   | Later
+Attach Photo Receipt     | Medium    | Medium | Later
+Currency Support         | Medium    | Medium | Later
+Offline Mode             | Medium    | High   | Later
+Notifications            | Low       | Medium | Later
 
 **3.Các tính năng bắt buộc phải có trong bản MVP:**
 1️⃣ Create Trip Group:
