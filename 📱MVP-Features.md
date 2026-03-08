@@ -53,6 +53,7 @@ Offline Mode             | Medium    | High   | Later
 Notifications            | Low       | Medium | Later
 
 **3.Các tính năng bắt buộc phải có trong bản MVP:**
+
 1️⃣ Create Trip Group:
 - Cho phép người dùng tạo chuyến đi và nhóm chi tiêu.
 Ví dụ:
@@ -73,11 +74,13 @@ B         | Ăn tối   | 600k
 
 4️⃣ Split Expense:
 - Tự động chia tiền cho các thành viên.
+
 Ví dụ:
 - Ăn tối 600k
 - 4 người → mỗi người 150k
 5️⃣ Expense List:
 -Hiển thị timeline chi tiêu.
+
 Ví dụ:
 - Taxi: 200k
 - Khách sạn: 2.000k
