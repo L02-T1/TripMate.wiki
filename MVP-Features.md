@@ -6,41 +6,47 @@ Create Trip Group | Tạo nhóm du lịch
 Invite Members    | Mời thành viên qua link / QR
 Member Management | Xem danh sách thành viên
 
-</body></html>Nhóm 2 - quản lý chi tiêu
-_Feature             | Mô tả_
-Add Expense          | Thêm khoản chi
-Split Expense        | Chia tiền cho các thành viên
-Category Tag         | Phân loại chi tiêu (ăn uống, khách sạn, di chuyển)
+Nhóm 2 - quản lý chi tiêu
+Feature      | Mô tả
+--           | --
+Add Expense  | Thêm khoản chi
+Split Expense | Chia tiền cho các thành viên
+Category Tag | Phân loại chi tiêu (ăn uống, khách sạn, di chuyển)
 Attach Photo Receipt | Chụp hóa đơn
-Nhóm 3 Quản lý chi tiêu
-_Feature           | Mô tả_
-Expense List       | Danh sách tất cả khoản chi
-Total Trip Cost    | Tổng chi phí chuyến đi
-Individual Balance | Ai đang nợ ai
-Nhóm 4 – Thanh toán
-_Feature              | Mô tả_
-Settlement Suggestion | Gợi ý cách thanh toán tối ưu
-Mark as Paid          | Đánh dấu đã trả tiền
-Nhóm 5 – Tiện ích
-_Feature         | Mô tả_
-Currency Support | Hỗ trợ nhiều loại tiền
-Offline Mode     | Ghi chi tiêu khi không có mạng
-Notifications    | Thông báo khi có chi tiêu mới
 
+Nhóm 3 Quản lý chi tiêu
+Feature | Mô tả
+-- | --
+Expense List | Danh sách tất cả khoản chi
+Total Trip Cost | Tổng chi phí chuyến đi
+Individual Balance | Ai đang nợ ai
+
+Nhóm 4 – Thanh toán
+| Feature               | Mô tả                        |
+| --------------------- | ---------------------------- |
+| Settlement Suggestion | Gợi ý cách thanh toán tối ưu |
+| Mark as Paid          | Đánh dấu đã trả tiền         |
+Nhóm 5 – Tiện ích
+| Feature          | Mô tả                          |
+| ---------------- | ------------------------------ |
+| Currency Support | Hỗ trợ nhiều loại tiền         |
+| Offline Mode     | Ghi chi tiêu khi không có mạng |
+| Notifications    | Thông báo khi có chi tiêu mới  |
 **2. Impact – Effort Matrix**
 - Phân loại tính năng theo tác động (Impact) và độ khó phát triển (Effort).
-_Feature              | Impact    | Effort | Priority_
-Create Trip Group     | High      | Low    | MVP
-Invite Members        | High      | Low    | MVP
-Add Expense           | Very High | Low    | MVP
-Split Expense         | Very High | Medium | MVP
-Expense List          | High      | Low    | MVP
-Individual Balance    | Very High | Medium | MVP
-Settlement Suggestion | High      | High   | Later
-Attach Photo Receipt  | Medium.   | Medium | Later
-Currency Support      | Medium    | Medium | Later
-Offline Mode          | Medium    | High.  | Later
-Notifications         | Low       | Medium | Later
+| Feature               | Impact    | Effort | Priority |
+| --------------------- | --------- | ------ | -------- |
+| Create Trip Group     | High      | Low    | MVP      |
+| Invite Members        | High      | Low    | MVP      |
+| Add Expense           | Very High | Low    | MVP      |
+| Split Expense         | Very High | Medium | MVP      |
+| Expense List          | High      | Low    | MVP      |
+| Individual Balance    | Very High | Medium | MVP      |
+| Settlement Suggestion | High      | High   | Later    |
+| Attach Photo Receipt  | Medium    | Medium | Later    |
+| Currency Support      | Medium    | Medium | Later    |
+| Offline Mode          | Medium    | High   | Later    |
+| Notifications         | Low       | Medium | Later    |
 
 **3.Các tính năng bắt buộc phải có trong bản MVP:**
 1️⃣ Create Trip Group:
