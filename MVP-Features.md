@@ -28,7 +28,6 @@ Nhóm 4 – Thanh toán
 | Mark as Paid          | Đánh dấu đã trả tiền         |
 Nhóm 5 – Tiện ích
 | Feature          | Mô tả                          |
-| ---------------- | ------------------------------ |
 | Currency Support | Hỗ trợ nhiều loại tiền         |
 | Offline Mode     | Ghi chi tiêu khi không có mạng |
 | Notifications    | Thông báo khi có chi tiêu mới  |
