@@ -57,13 +57,17 @@ Notifications            | Low       | Medium | Later
 1️⃣ Create Trip Group:
 - Cho phép người dùng tạo chuyến đi và nhóm chi tiêu.
 Ví dụ:
+
 Trip: “Phú Quốc 3 ngày”
+
 Thành viên: A, B, C, D
 
 2️⃣ Invite Members:
 - Cho phép mời bạn bè vào nhóm.
 Cách thực hiện:
+
 +Link mời
+
 +QR code
 
 3️⃣ Add Expense:
@@ -78,16 +82,24 @@ B         | Ăn tối   | 600k
 - Tự động chia tiền cho các thành viên.
 
 Ví dụ:
+
 - Ăn tối 600k
+
 - 4 người → mỗi người 150k
+
 5️⃣ Expense List:
 -Hiển thị timeline chi tiêu.
 
 Ví dụ:
+
 - Taxi: 200k
+
 - Khách sạn: 2.000k
+
 - Ăn tối: 600k
+
 6️⃣ Individual Balance:
+
 - Tính toán ai đang nợ ai.
 
 Ví dụ:
