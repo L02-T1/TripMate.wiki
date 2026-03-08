@@ -62,6 +62,7 @@ Cách thực hiện:
 3️⃣ Add Expense:
 - Tính năng cốt lõi nhất.
 | Người trả | Nội dung | Số tiền |
+| --------- | -------- | ------- |
 | A         | Taxi     | 200k    |
 | B         | Ăn tối   | 600k    |
 4️⃣ Split Expense:
@@ -79,6 +80,7 @@ Ví dụ:
 - Tính toán ai đang nợ ai.
 Ví dụ:
 | Person | Balance |
+| ------ | ------- |
 | A      | +300k   |
 | B      | -150k   |
 | C      | -150k   |
