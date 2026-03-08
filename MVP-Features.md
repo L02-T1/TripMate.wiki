@@ -33,8 +33,10 @@ Nhóm 5 – Tiện ích
 | Currency Support | Hỗ trợ nhiều loại tiền         |
 | Offline Mode     | Ghi chi tiêu khi không có mạng |
 | Notifications    | Thông báo khi có chi tiêu mới  |
+
 **2. Impact – Effort Matrix**
 - Phân loại tính năng theo tác động (Impact) và độ khó phát triển (Effort).
+
 Feature                  | Impact    | Effort | Priority
 --                       | --        | --     | --
 Create Trip Group        | High      | Low    | MVP
@@ -62,6 +64,7 @@ Cách thực hiện:
 +QR code
 3️⃣ Add Expense:
 - Tính năng cốt lõi nhất.
+
 Người trả | Nội dung | Số tiền
 --        | --       | --
 A         | Taxi     | 200k
@@ -81,6 +84,7 @@ Ví dụ:
 6️⃣ Individual Balance:
 - Tính toán ai đang nợ ai.
 Ví dụ:
+
 Person | Balance
 --     | --
 A      | +300k
