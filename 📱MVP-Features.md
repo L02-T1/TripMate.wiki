@@ -59,11 +59,13 @@ Notifications            | Low       | Medium | Later
 Ví dụ:
 Trip: “Phú Quốc 3 ngày”
 Thành viên: A, B, C, D
+
 2️⃣ Invite Members:
 - Cho phép mời bạn bè vào nhóm.
 Cách thực hiện:
 +Link mời
 +QR code
+
 3️⃣ Add Expense:
 - Tính năng cốt lõi nhất.
 
