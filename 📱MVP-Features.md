@@ -115,6 +115,7 @@ B      | -150k
 C      | -150k
 
 **4. Vì sao chọn các feature này cho MVP**
+
 Các tính năng trên được chọn vì:
 1. Giải quyết vấn đề cốt lõi
 - Mục tiêu app:
