@@ -15,23 +15,23 @@
 
 ### 🚀 Project Overview
 Tổng quan về dự án, mục tiêu và giá trị mang lại.  
-👉 [Xem chi tiết](./Project-Overview)
+👉 [Xem chi tiết](./🎨Project-Overview)
 
 ### 💭 User Flows
 Các kịch bản sử dụng chính, hành trình người dùng.  
-👉 [Khám phá](./User-Flows)
+👉 [Khám phá](./💭-User-Flows)
 
 ### 📊 Business Canvas
 Phân tích mô hình kinh doanh, giá trị và khách hàng mục tiêu.  
-👉 [Xem Canvas](./Business-Canvas)
+👉 [Xem Canvas](./📊-Business-Canvas)
 
 ### 🌍 Market Research
 Nghiên cứu thị trường, đối thủ và cơ hội.  
-👉 [Xem nghiên cứu](./Market-Research)
+👉 [Xem nghiên cứu](./📊-Market-Research-&-Analysis)
 
 ### 🛠️ MVP Features
 Danh sách tính năng cốt lõi của phiên bản đầu tiên.  
-👉 [Xem tính năng](./MVP-Features)
+👉 [Xem tính năng](./📱MVP-Features)
 
 ---
 
