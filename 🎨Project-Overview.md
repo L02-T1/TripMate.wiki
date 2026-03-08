@@ -1,6 +1,6 @@
 ## 🌟 Project Name: **Group Travel Expense App**  
 
-## ✨ Slogan: **Making Group Travel Easy and Affordable**  
+## ✨ Slogan: **Travel Smart, Spend Wisely**  
 
 ## 📜 Description:  
 The Group Travel Expense App is designed to streamline the process of managing expenses for group trips. It enables users to easily track, split, and settle expenses while traveling with friends, family, or colleagues.  
