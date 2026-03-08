@@ -1,4 +1,3 @@
-# User Flow
 This page describes the main user flows of the Group Trip Management App.
 
 1. Create Group Trip 🚀
