@@ -81,6 +81,7 @@ A         | Taxi     | 200k
 B         | Ăn tối   | 600k
 
 4️⃣ Split Expense:
+
 - Tự động chia tiền cho các thành viên.
 
 Ví dụ:
@@ -90,6 +91,7 @@ Ví dụ:
 - 4 người → mỗi người 150k
 
 5️⃣ Expense List:
+
 -Hiển thị timeline chi tiêu.
 
 Ví dụ:
