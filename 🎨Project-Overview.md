@@ -1,4 +1,4 @@
-## 🌟 Project Name: **Group Travel Expense App**  
+## 🌟 Project Name: **TripMate**  
 
 ## ✨ Slogan: **Travel Smart, Spend Wisely**  
 
