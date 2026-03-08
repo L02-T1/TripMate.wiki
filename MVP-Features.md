@@ -1,4 +1,5 @@
 **1. Feature List (Danh sách tính năng)**
+
 Nhóm 1 – Quản lý nhóm
 Feature           | Mô tả
 --                | --
@@ -83,6 +84,7 @@ Ví dụ:
 - Ăn tối: 600k
 6️⃣ Individual Balance:
 - Tính toán ai đang nợ ai.
+
 Ví dụ:
 
 Person | Balance
